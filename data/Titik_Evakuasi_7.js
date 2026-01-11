@@ -1,0 +1,1 @@
+var json_Titik_Evakuasi_7 = {"type":"FeatureCollection","name":"Titik_Evakuasi_7","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"Id":0.0,"RS":"Rs Santo Yusuf"},"geometry":{"type":"Point","coordinates":[107.64372930193008,-6.906773743239569]}}]}
